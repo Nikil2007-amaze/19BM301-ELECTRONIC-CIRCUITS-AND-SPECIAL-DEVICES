@@ -80,7 +80,8 @@ V<sub>DS</sub> = 3V
 
 ## GRAPH (plotted from observed readings):
 
-<img width="800" alt="JFET drain and transfer characteristics" src="images/exp3_jfet.png" />
+<img width="3300" height="3600" alt="Exp_3_JFET_Annotated" src="https://github.com/user-attachments/assets/5d381512-06ad-4bbf-94a3-64a1f4268f95" />
+
 
 ## CALCULATION:
 
