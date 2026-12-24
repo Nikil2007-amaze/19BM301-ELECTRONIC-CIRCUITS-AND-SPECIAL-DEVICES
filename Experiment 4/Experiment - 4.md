@@ -105,8 +105,7 @@ $$\%\ \text{error} = \frac{f_{theo}-f_{prac}}{f_{theo}}\times100 = \frac{277.1-2
 All three trials are about 5 % below theory. This comes from transistor and stray capacitances, the loading of the tank by the transistor, and component tolerances.
 
 ## GRAPH:
-
-<img width="800" alt="Theoretical vs practical frequency" src="images/exp4_exp5_frequency.png" />
+<img width="3300" height="2100" alt="Exp_4_Colpitts_Annotated" src="https://github.com/user-attachments/assets/dde586d2-5c89-408f-a731-f1a3d7d5aaf3" />
 
 The frequency falls as C<sub>2</sub> increases, as \(f_o \propto 1/\sqrt{C_{eq}}\) predicts.
 
